@@ -26,7 +26,7 @@ export default function StudentProfileEditor({ accountId, fullName, studentId })
         >
           <section className="student-modal" role="dialog" aria-modal="true" aria-labelledby="edit-student-title">
             <h2 id="edit-student-title">Edit student profile</h2>
-            <p>Update the student's name or student ID.</p>
+            <p>Update the student&apos;s name or student ID.</p>
             <EditStudentForm
               accountId={accountId}
               fullName={fullName}

@@ -25,7 +25,10 @@ export default function AdminDashboardPage() {
           <AdminAccountEmail />
         </Suspense>
         <div className="login-notice"><span className="notice-dot" />Review student account profiles and status.</div>
-        <Link className="button button-dark account-home" href="/admin/students">Manage students <ArrowRight size={16} /></Link>
+        <div className="admin-dashboard-actions">
+          <Link className="button button-dark account-home" href="/admin/quizzes">Manage quizzes <ArrowRight size={16} /></Link>
+          <Link className="button button-secondary account-home" href="/admin/students">Manage students <ArrowRight size={16} /></Link>
+        </div>
         <Link className="login-home-link admin-home-link" href="/">Return to homepage</Link>
       </section>
       <footer className="login-footer">JayQ - Clear assessments. Confident progress.</footer>

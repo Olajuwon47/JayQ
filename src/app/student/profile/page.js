@@ -56,3 +56,4 @@ async function StudentProfileDetails() {
 
   return <StudentSelfService profile={profile} email={typeof claims.email === "string" ? claims.email : ""} />;
 }
+
